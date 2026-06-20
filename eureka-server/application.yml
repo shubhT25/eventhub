@@ -1,0 +1,21 @@
+server:
+  port: 8761          # The standard, conventional Eureka port
+
+spring:
+  application:
+    name: eureka-server
+
+eureka:
+  instance:
+    hostname: localhost
+  client:
+    # This IS the registry, so it does not register with itself...
+    register-with-eureka: false
+    # ...and it does not need to fetch a registry from anyone else.
+    fetch-registry: false
+    service-url:
+      defaultZone: http://localhost:8761/eureka/
+  server:
+    # In dev, turn OFF self-preservation so dead services disappear quickly.
+    # In production you would usually leave this ON (true) to survive network blips.
+    enable-self-preservation: false

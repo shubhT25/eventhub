@@ -4,12 +4,13 @@ target/
 *.jar
 !**/src/**/*.jar
 
-# IntelliJ / Eclipse
+# IntelliJ / Eclipse / VSCode
 .idea/
 *.iml
 .classpath
 .project
 .settings/
+.vscode
 
 # Node / React
 node_modules/
